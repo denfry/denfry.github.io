@@ -1,0 +1,71 @@
+{
+  "name": "pol-local-guide",
+  "url": "http://127.0.0.1:3102/guide",
+  "date": "2026-11-03T09:08:50.268Z",
+  "lighthouseMobile": {
+    "perf": 100,
+    "a11y": 100,
+    "bp": 100,
+    "seo": 100,
+    "fcp": 1212.3434,
+    "lcp": 1212.3434,
+    "tbt": 27,
+    "cls": 0.03998329283110571,
+    "si": 1835.2202601525619,
+    "bytes": 505645,
+    "runsPerf": [
+      100,
+      100,
+      100
+    ],
+    "runsLcp": [
+      1211,
+      1212,
+      1214
+    ],
+    "failedA11y": [],
+    "finalUrl": "http://127.0.0.1:3102/guide"
+  },
+  "axe": {
+    "375": [
+      {
+        "id": "landmark-main-is-top-level",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Main landmark should not be contained in another landmark"
+      },
+      {
+        "id": "landmark-no-duplicate-main",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Document should not have more than one main landmark"
+      },
+      {
+        "id": "landmark-unique",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination"
+      }
+    ],
+    "1440": [
+      {
+        "id": "landmark-main-is-top-level",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Main landmark should not be contained in another landmark"
+      },
+      {
+        "id": "landmark-no-duplicate-main",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Document should not have more than one main landmark"
+      },
+      {
+        "id": "landmark-unique",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination"
+      }
+    ]
+  }
+}

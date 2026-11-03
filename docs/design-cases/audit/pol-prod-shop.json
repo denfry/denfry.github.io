@@ -1,0 +1,33 @@
+{
+  "name": "pol-prod-shop",
+  "url": "https://politernal.ru/shop",
+  "date": "2026-11-03T09:11:08.424Z",
+  "lighthouseMobile": {
+    "perf": 99,
+    "a11y": 100,
+    "bp": 96,
+    "seo": 100,
+    "fcp": 1086,
+    "lcp": 1086,
+    "tbt": 45,
+    "cls": 0,
+    "si": 3573.259652215585,
+    "bytes": 410557,
+    "runsPerf": [
+      96,
+      99,
+      99
+    ],
+    "runsLcp": [
+      1086,
+      1241,
+      1080
+    ],
+    "failedA11y": [],
+    "finalUrl": "https://politernal.ru/shop"
+  },
+  "axe": {
+    "375": [],
+    "1440": []
+  }
+}

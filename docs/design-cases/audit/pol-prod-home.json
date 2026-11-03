@@ -1,0 +1,33 @@
+{
+  "name": "pol-prod-home",
+  "url": "https://politernal.ru/",
+  "date": "2026-11-03T09:10:12.171Z",
+  "lighthouseMobile": {
+    "perf": 91,
+    "a11y": 100,
+    "bp": 100,
+    "seo": 100,
+    "fcp": 1080,
+    "lcp": 3030,
+    "tbt": 99,
+    "cls": 0,
+    "si": 4639.248385375541,
+    "bytes": 470087,
+    "runsPerf": [
+      93,
+      91,
+      90
+    ],
+    "runsLcp": [
+      2978,
+      3030,
+      3100
+    ],
+    "failedA11y": [],
+    "finalUrl": "https://politernal.ru/"
+  },
+  "axe": {
+    "375": [],
+    "1440": []
+  }
+}

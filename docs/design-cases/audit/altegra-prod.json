@@ -1,0 +1,33 @@
+{
+  "name": "altegra-prod",
+  "url": "https://uk-altegra.vercel.app/",
+  "date": "2026-11-03T09:13:32.359Z",
+  "lighthouseMobile": {
+    "perf": 98,
+    "a11y": 100,
+    "bp": 100,
+    "seo": 100,
+    "fcp": 1100.2559999999999,
+    "lcp": 2150.256,
+    "tbt": 90,
+    "cls": 0,
+    "si": 2848.051056999862,
+    "bytes": 388862,
+    "runsPerf": [
+      99,
+      98,
+      98
+    ],
+    "runsLcp": [
+      1530,
+      2170,
+      2150
+    ],
+    "failedA11y": [],
+    "finalUrl": "https://uk-altegra.vercel.app/"
+  },
+  "axe": {
+    "375": [],
+    "1440": []
+  }
+}

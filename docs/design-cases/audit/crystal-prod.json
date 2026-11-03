@@ -1,0 +1,59 @@
+{
+  "name": "crystal-prod",
+  "url": "https://crystal-tower-ten.vercel.app/",
+  "date": "2026-11-03T09:12:52.264Z",
+  "lighthouseMobile": {
+    "perf": 93,
+    "a11y": 100,
+    "bp": 92,
+    "seo": 100,
+    "fcp": 2047.958,
+    "lcp": 2881.924,
+    "tbt": 0,
+    "cls": 0,
+    "si": 2568.6021300008756,
+    "bytes": 609680,
+    "runsPerf": [
+      93,
+      82,
+      99
+    ],
+    "runsLcp": [
+      2882,
+      4066,
+      2181
+    ],
+    "failedA11y": [],
+    "finalUrl": "https://crystal-tower-ten.vercel.app/"
+  },
+  "axe": {
+    "375": [
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "All page content should be contained by landmarks"
+      },
+      {
+        "id": "scrollable-region-focusable",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Scrollable region must have keyboard access"
+      }
+    ],
+    "1440": [
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "All page content should be contained by landmarks"
+      },
+      {
+        "id": "scrollable-region-focusable",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Scrollable region must have keyboard access"
+      }
+    ]
+  }
+}
